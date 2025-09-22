@@ -1,0 +1,7 @@
+id,name,qualification,skills,sector_preferences,location_preferences,social_group,past_participation
+C1,Asha B,BE CS,python;ml;data,technology;governance,delhi;mumbai;remote,women,0
+C2,Ravi K,BCom,excel;finance;analysis,finance;governance,bengaluru;remote,ews,0
+C3,Meera S,BA,communication;research;writing,governance;social,delhi;kolkata,women,1
+C4,Imran H,BSc,python;gis;data,environment;governance,remote;hyderabad,obc,0
+C5,Anita P,MBA,management;finance;policy,finance;governance,mumbai;delhi,sc,0
+

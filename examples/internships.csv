@@ -1,0 +1,7 @@
+id,title,sector,location,required_skills,capacity
+I1,Data Analyst Intern - IT Ministry,technology,delhi,python;data;ml,2
+I2,Finance Analyst - PSU,finance,mumbai,finance;excel;analysis,1
+I3,Policy Research - Dept. of Admin,governance,delhi,research;writing;communication,1
+I4,GIS Assistant - Env Dept,environment,hyderabad,gis;python;data,1
+I5,Digital Governance - NIC,technology,remote,python;communication,1
+
